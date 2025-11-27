@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "HTB Academy Retake",
+  "version": "1.0",
+  "description": "Allows reattempting HTB Academy challenges locally by resetting flags and simulating submission.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://academy.hackthebox.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon.png"
+  }
+}
